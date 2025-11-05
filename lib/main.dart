@@ -21,13 +21,13 @@ class MainApp extends StatelessWidget {
               margin: EdgeInsets.all(20),
               padding: EdgeInsets.all(16),
               decoration: BoxDecoration(
-                color: Colors.blue,
-                borderRadius: BorderRadius.circular(12),
+                color: Colors.green,
+                borderRadius: BorderRadius.circular(16),
               ),
               child: Text(
                 'Boite Stylisée avec Container',
                 style: TextStyle(
-                  color: Colors.white,
+                  color: const Color.fromARGB(255, 255, 255, 255),
                   fontSize: 18,
               ),
               ),
