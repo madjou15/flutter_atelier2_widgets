@@ -9,17 +9,33 @@ class MainApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return const MaterialApp(
+    return  MaterialApp(
       home: Scaffold(
         body: Center(
           child:Column(
             children: [
               Text('Hello World!'),
-              Text('Madjou15')
-            ],
-        ),
+              Text('Madjou15'),
+            
+            Container(
+              margin: EdgeInsets.all(20),
+              padding: EdgeInsets.all(16),
+              decoration: BoxDecoration(
+                color: Colors.blue,
+                borderRadius: BorderRadius.circular(12),
+              ),
+              child: Text(
+                'Boite Stylisée avec Container',
+                style: TextStyle(
+                  color: Colors.white,
+                  fontSize: 18,
+              ),
+              ),
+            ),
+                 
+        ],
         ),
       ),
-    );
+    ),);
   }
 }
