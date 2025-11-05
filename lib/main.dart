@@ -16,6 +16,16 @@ class MainApp extends StatelessWidget {
             children: [
               Text('Hello World!'),
               Text('Madjou15'),
+            Column(
+              mainAxisAlignment: MainAxisAlignment.center,
+              crossAxisAlignment: CrossAxisAlignment.center,
+              children: [
+                Text('Titre Principal', style: TextStyle(fontSize: 25)),
+                SizedBox(height: 20),
+                Text('Sous-titre ou description'),
+                Icon(Icons.thumb_up, color: Colors.green, size: 50),
+              ],
+            ),  
             Row(
               mainAxisAlignment: MainAxisAlignment.spaceAround,
               crossAxisAlignment: CrossAxisAlignment.center,
