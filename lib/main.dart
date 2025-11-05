@@ -27,7 +27,7 @@ class MainApp extends StatelessWidget {
               ],
             ),  
             Row(
-              mainAxisAlignment: MainAxisAlignment.spaceAround,
+              mainAxisAlignment: MainAxisAlignment.spaceBetween,
               crossAxisAlignment: CrossAxisAlignment.center,
               children: [
                 Icon(Icons.home, color: Colors.blue, size: 40),
@@ -50,11 +50,11 @@ class MainApp extends StatelessWidget {
             ),  
             
             Container(
-              margin: EdgeInsets.all(20),
-              padding: EdgeInsets.all(16),
+              margin: EdgeInsets.all(30),
+              padding: EdgeInsets.all(20),
               decoration: BoxDecoration(
-                color: Colors.green,
-                borderRadius: BorderRadius.circular(16),
+                color: Colors.red,
+                borderRadius: BorderRadius.circular(20),
               ),
               child: Text(
                 'Boite Stylisée avec Container',
